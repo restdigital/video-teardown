@@ -1,0 +1,17 @@
+numpy<2.1
+soundfile
+librosa
+opencv-python-headless
+pillow
+matplotlib
+faster-whisper
+dora-search
+einops
+julius
+lameenc
+openunmix
+pyyaml
+tqdm
+pyclipper
+shapely
+six
