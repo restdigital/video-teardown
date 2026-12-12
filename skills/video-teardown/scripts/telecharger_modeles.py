@@ -10,7 +10,7 @@ FICHIERS = {
        if shutil.which("nvidia-smi") else {}),  # 347 Mo, pleine précision : seule version qui va vite sur GPU
     "ast/config.json": f"{H}/MIT/ast-finetuned-audioset-10-10-0.4593/resolve/main/config.json",
     "ast/preprocessor_config.json": f"{H}/MIT/ast-finetuned-audioset-10-10-0.4593/resolve/main/preprocessor_config.json",
-    "demucs/htdemucs.th": f"{H}/anchor-flux/demucs-htdemucs/resolve/main/htdemucs.th",
+    "demucs/htdemucs.th": "https://dl.fbaipublicfiles.com/demucs/hybrid_transformer/955717e8-8726e21a.th",  # fichier officiel de Meta, empreinte vérifiée avant chargement (oreilles.py)
     **{f"whisper-small/{f}": f"{H}/Systran/faster-whisper-small/resolve/main/{f}"
        for f in ("config.json", "model.bin", "tokenizer.json", "vocabulary.txt")},
 }

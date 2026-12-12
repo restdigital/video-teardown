@@ -1,5 +1,5 @@
 """OREILLES : niveaux, silences, séparation demucs, transcription, bruitages (AudioSet), musique, spectrogrammes."""
-import gc, json, os, re, subprocess
+import gc, hashlib, json, os, re, subprocess
 from pathlib import Path
 import numpy as np
 
@@ -84,7 +84,13 @@ def separer(wav, dossier_modeles, sortie, appareil="auto", toutes=False):
     from demucs.pretrained import get_model
     dev = appareil_torch(appareil)
     repo = Path(dossier_modeles) / "demucs"
-    modele = get_model("htdemucs", repo=repo) if (repo / "htdemucs.th").exists() else get_model("htdemucs")
+    if (repo / "htdemucs.th").exists():
+        # le chargement exécute du code (pickle) : on refuse tout fichier qui n'est pas celui de Meta
+        if hashlib.sha256((repo / "htdemucs.th").read_bytes()).hexdigest() != "8726e21a993978c7ba086d3872e7608d7d5bfca646ca4aca459ffda844faa8b4":
+            raise RuntimeError("htdemucs.th : empreinte SHA-256 inattendue, fichier non chargé")
+        modele = get_model("htdemucs", repo=repo)
+    else:
+        modele = get_model("htdemucs")
     modele.eval()
     x, sr = sf.read(str(wav), dtype="float32", always_2d=True)
     x = torch.from_numpy(x.T.copy())

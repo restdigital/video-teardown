@@ -15,7 +15,7 @@ Options: `--langue en`, `--appareil cpu|cuda`, `--modele-whisper <name or folder
 Each step is cached in `<folder>/cache/`: if a run is cut off, launch the same command again.
 
 ## Install, once per machine
-Python 3.10 to 3.12 and ffmpeg, then `python <skill>/scripts/installer.py`. It creates a virtual environment, installs the packages and downloads free models (about 660 MB, no account or key). An NVIDIA card makes it about four times faster.
+Python 3.10 to 3.12 and ffmpeg, then `python <skill>/scripts/installer.py`. It creates a virtual environment, installs the packages and downloads free models (about 660 MB, about 1 GB with an NVIDIA card, plus the Python packages; no account or key). An NVIDIA card makes it about four times faster.
 
 ## Output (the report is written in French)
 | File | Content |
