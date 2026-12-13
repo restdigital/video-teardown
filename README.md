@@ -20,7 +20,7 @@ Your video is not uploaded anywhere. Free models, no account, no key.
 ## ✦ Install
 
 ```bash
-npx skills add horizonchapter/video-teardown
+npx skills add restdot/video-teardown
 ```
 
 Then ask your agent to run the installer of the skill (`scripts/installer.py`). Needs Python 3.10 to 3.12 and ffmpeg.
