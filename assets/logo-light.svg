@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="110" viewBox="0 0 360 110" role="img" aria-label="video-teardown">
+  <g fill="none" stroke="#111111" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="140" y="24" width="80" height="62" rx="10"/>
+      <line x1="140" y1="44" x2="220" y2="44"/>
+      <line x1="162" y1="24" x2="152" y2="44"/>
+      <line x1="186" y1="24" x2="176" y2="44"/>
+      <line x1="208" y1="24" x2="198" y2="44"/>
+      <polygon points="172,54 172,74 191,64" fill="#111111" stroke="none"/>
+    </g>
+</svg>

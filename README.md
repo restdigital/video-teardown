@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="assets/banner.png" width="100%" alt="Video Teardown">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/logo-light.svg">
+    <img src="assets/logo-dark.svg" width="240" alt="Video Teardown">
+  </picture>
 </p>
 
 <h1 align="center">video-teardown</h1>
